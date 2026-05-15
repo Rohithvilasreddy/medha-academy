@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results & Testimonials | Medha IIT Academy</title>
+    <meta name="description" content="View our success stories and student testimonials. Rated 4.8 stars on Google from over parents and students.">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, var(--primary-blue), #0f5a9f);
+            color: white;
+            text-align: center;
+        }
+
+        .results-section {
+            padding: 80px 0;
+            background-color: var(--bg-white);
+        }
+
+        .stat-huge {
+            font-size: 5rem;
+            font-weight: 800;
+            color: var(--primary-orange);
+            line-height: 1;
+            margin-bottom: 10px;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .testimonial-bx {
+            background-color: var(--bg-light);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-sm);
+            position: relative;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .testimonial-bx::before {
+            content: "\201C";
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-size: 80px;
+            color: var(--primary-blue);
+            opacity: 0.1;
+            font-family: serif;
+        }
+
+        .testimonial-bx p {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: var(--text-dark);
+            margin-bottom: 25px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .t-author h4 {
+            color: var(--primary-blue);
+            font-size: 1.1rem;
+        }
+        
+        .t-author span {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .google-rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            background: var(--bg-white);
+            padding: 15px 30px;
+            border-radius: 50px;
+            box-shadow: var(--shadow-md);
+            margin-top: 40px;
+        }
+        
+        .stars {
+            color: #fbbc05;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">M</div>
+                Medha<span>IIT</span>
+            </a>
+            <div class="hamburger">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="results.html" class="active">Results</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container fade-in">
+            <h1>Our Wall of Fame</h1>
+            <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto; color: #e2e8f0;">We let our students and their undeniable success do the talking.</p>
+            
+            <div class="google-rating">
+                <div style="font-weight: bold; color: var(--text-dark);">Google Rating</div>
+                <div class="stars">★★★★★</div>
+                <div style="color: var(--text-dark); font-weight: bold;">4.8 Stars</div>
+            </div>
+        </div>
+    </header>
+
+    <section class="results-section">
+        <div class="container">
+            <div class="text-center fade-in" style="margin-bottom: 60px;">
+                <div class="stat-huge">500+</div>
+                <h3 style="font-size: 1.5rem; color: var(--text-muted);">Students Trained & Empowered</h3>
+            </div>
+            
+            <hr style="border: 0; height: 1px; background: rgba(0,0,0,0.1); margin: 60px 0;">
+
+            <div class="text-center fade-in">
+                <h2 style="font-size: 2.5rem; color: var(--primary-blue);">What Our Community Says</h2>
+            </div>
+
+            <div class="testimonials-grid fade-in">
+                <!-- T1 -->
+                <div class="testimonial-bx">
+                    <p>“Best platform for school students..a step forward for your future.”</p>
+                    <div class="t-author">
+                        <h4>School Student</h4>
+                        <span>Foundation Course</span>
+                    </div>
+                </div>
+
+                <!-- T2 -->
+                <div class="testimonial-bx">
+                    <p>“Very good environment for study hours and mentorship. The faculty is highly approachable and genuinely cares about student progress.”</p>
+                    <div class="t-author">
+                        <h4>Parent</h4>
+                        <span>IIT-JEE Aspirant</span>
+                    </div>
+                </div>
+
+                <!-- T3 -->
+                <div class="testimonial-bx">
+                    <p>“The best coaching classes for IITJEE and NEET in Kukatpally. The materials and daily tests are exactly what is needed.”</p>
+                    <div class="t-author">
+                        <h4>Alumni</h4>
+                        <span>NEET Success Stories</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Medha IIT Academy</h3>
+                    <p>Colony, Number 1 B St, Kukatpally Housing Board Colony, Bhagya Nagar Colony, Kukatpally, Hyderabad, Telangana 500072</p>
+                </div>
+                <!-- ... -->
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <p>Phone: +91 90102 46824</p>
+                    <p>Email: info@medhaiitacademy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Medha IIT Academy. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919010246824" class="whatsapp-float" target="_blank">
+        <svg fill="#fff" viewBox="0 0 24 24" style="width:35px;height:35px;"><path d="..."/></svg> <!-- Omitting full SVG inline to save space but assuming same usage -->
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

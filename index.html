@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medha IIT Academy | IIT-JEE & NEET Coaching in Hyderabad</title>
+    <meta name="description" content="Shape your IIT & NEET dreams with expert mentorship at Medha IIT Academy, Kukatpally. Small batch sizes, experienced faculty, and daily practice tests.">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Inline styles specific to index for layout -->
+    <style>
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(10, 66, 117, 0.95), rgba(10, 66, 117, 0.85)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: var(--bg-white);
+            padding-top: 80px; /* Offset for navbar */
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--primary-orange);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #e2e8f0;
+            max-width: 600px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 80px 0;
+            background-color: var(--bg-white);
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .about-img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Courses Section */
+        .courses-section {
+            padding: 80px 0;
+            background-color: var(--bg-light);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .course-card {
+            background: var(--bg-white);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-blue);
+        }
+
+        .course-icon {
+            width: 60px;
+            height: 60px;
+            background-color: #f1f5f9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 24px;
+            color: var(--primary-blue);
+        }
+
+        /* Stats Banner */
+        .stats-section {
+            background: linear-gradient(135deg, var(--primary-orange), #ff6b00);
+            padding: 60px 0;
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+            background: var(--bg-white);
+        }
+        
+        .testimonial-card {
+            background: var(--bg-light);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: "\201C";
+            font-size: 60px;
+            color: var(--primary-orange);
+            opacity: 0.2;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-family: serif;
+        }
+
+        .cta-section {
+            padding: 80px 0;
+            background-color: var(--primary-blue);
+            color: white;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .about-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: 1fr; gap: 30px; }
+            .hero-buttons { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">M</div>
+                Medha<span>IIT</span>
+            </a>
+            <div class="hamburger">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="results.html">Results</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Shape Your <span>IIT & NEET</span> Dreams with Expert Mentorship</h1>
+                <p>Join Kukatpally's finest coaching institute. We offer highly personalized mentorship, small batch sizes, and comprehensive curriculum to ensure your success.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Book Free Demo Class</a>
+                    <a href="tel:+919010246824" class="btn btn-accent">Call Now</a>
+                    <a href="https://wa.me/919010246824" class="btn btn-outline" style="border-color:white; color:white;">WhatsApp Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Snippet -->
+    <section class="about-section fade-in">
+        <div class="container about-grid">
+            <div>
+                <h2 class="text-primary" style="font-size: 2.5rem; margin-bottom: 20px;">Welcome to Medha IIT Academy</h2>
+                <p style="margin-bottom: 15px; color: var(--text-muted);">At Medha IIT Academy, we believe in nurturing student potential. Our experienced faculty provides the best competitive exam preparation tailored individually for each student.</p>
+                <ul style="margin-bottom: 25px; line-height: 2;">
+                    <li>✓ 1-to-1 Personal Mentorship</li>
+                    <li>✓ Experienced Faculty Members</li>
+                    <li>✓ Small Batch Sizes for Dedicated Focus</li>
+                </ul>
+                <a href="about.html" class="btn btn-primary">Discover More</a>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Students studying together" class="about-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="stats-section fade-in">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>500+</h3>
+                <p>Students Trained</p>
+            </div>
+            <div class="stat-item">
+                <h3>10+</h3>
+                <p>Expert Faculty</p>
+            </div>
+            <div class="stat-item">
+                <h3>95%</h3>
+                <p>Parent Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="courses-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Our Programs</h2>
+                <p class="text-muted">Comprehensive coaching designed to crack India's toughest exams.</p>
+            </div>
+            <div class="courses-grid fade-in">
+                <div class="course-card">
+                    <div class="course-icon">⚛</div>
+                    <h3>IIT-JEE Coaching</h3>
+                    <p class="text-muted" style="margin-top: 15px;">Mains & Advanced preparation with rigorous testing and daily practice problem sheets.</p>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">⚕</div>
+                    <h3>NEET Coaching</h3>
+                    <p class="text-muted" style="margin-top: 15px;">Targeted biology and science modules specifically curated for absolute excellence in NEET.</p>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">📐</div>
+                    <h3>Foundation Courses</h3>
+                    <p class="text-muted" style="margin-top: 15px;">Early start programs ensuring fundamentally strong concepts from 8th-10th grade.</p>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">📚</div>
+                    <h3>School Tuition</h3>
+                    <p class="text-muted" style="margin-top: 15px;">Dedicated support for school syllabus parallel to competitive preparation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>What Parents & Students Say</h2>
+                <p>Rated 4.8 Stars on Google</p>
+            </div>
+            <div class="courses-grid fade-in">
+                <div class="testimonial-card">
+                    <p style="font-style: italic;">“Best platform for school students..a step forward for your future.”</p>
+                    <h5 style="margin-top: 20px; color: var(--primary-blue);">Student</h5>
+                </div>
+                <div class="testimonial-card">
+                    <p style="font-style: italic;">“Very good environment for study hours and mentorship.”</p>
+                    <h5 style="margin-top: 20px; color: var(--primary-blue);">Parent</h5>
+                </div>
+                <div class="testimonial-card">
+                    <p style="font-style: italic;">“The best coaching classes for IITJEE and NEET.”</p>
+                    <h5 style="margin-top: 20px; color: var(--primary-blue);">Alumni</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Why Choose Medha Academy?</h2>
+                <p class="text-muted">We provide an unmatched environment for cracking IIT-JEE & NEET.</p>
+            </div>
+            <div class="features-grid fade-in">
+                <div class="feature-box">
+                    <i class="fas fa-user-graduate"></i>
+                    <h4>1-to-1 Mentorship</h4>
+                    <p class="text-muted" style="margin-top: 10px;">Personal guidance tailored to each student's learning curve.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h4>Experienced Faculty</h4>
+                    <p class="text-muted" style="margin-top: 10px;">Learn from the best educators with proven track records.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-file-alt"></i>
+                    <h4>Daily Practice Tests</h4>
+                    <p class="text-muted" style="margin-top: 10px;">Rigorous testing to improve accuracy and speed.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-comments"></i>
+                    <h4>Doubt Clarification</h4>
+                    <p class="text-muted" style="margin-top: 10px;">Dedicated sessions to ensure no doubts remain unresolved.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-book-open"></i>
+                    <h4>Strong Study Environment</h4>
+                    <p class="text-muted" style="margin-top: 10px;">Distraction-free infra for optimum focus and learning.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Parent Progress Reports</h4>
+                    <p class="text-muted" style="margin-top: 10px;">Regular updates on your child's academic performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Campus & Classrooms</h2>
+                <p class="text-muted">A glimpse into our state-of-the-art facilities.</p>
+            </div>
+            <div class="gallery-grid fade-in">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=80" alt="Classroom"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" alt="Study Area"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="Students"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=600&q=80" alt="Mentorship"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container faq-container">
+            <div class="section-header fade-in">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="fade-in">
+                <div class="faq-item">
+                    <div class="faq-question">What are the batch sizes? <i class="fas fa-plus"></i></div>
+                    <div class="faq-answer">We strictly maintain small batch sizes (max 20-30 students) to ensure personal attention and 1-to-1 mentorship for proper focus.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer demo classes? <i class="fas fa-plus"></i></div>
+                    <div class="faq-answer">Yes, we offer free trial/demo classes so students and parents can experience our teaching methodology before enrolling.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What study materials are provided? <i class="fas fa-plus"></i></div>
+                    <div class="faq-answer">We provide highly curated, subject-wise study material aligned with the latest syllabus for IIT-JEE & NEET, along with daily practice problem (DPP) sheets.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact-home">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Get in Touch</h2>
+                <p class="text-muted">Have any queries? We are here to help you.</p>
+            </div>
+            <div class="contact-grid fade-in">
+                <div class="contact-form">
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Student Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email Address">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required style="color: var(--text-dark);">
+                                <option value="" disabled selected>Select Course</option>
+                                <option value="iit-jee">IIT-JEE Coaching</option>
+                                <option value="neet">NEET Coaching</option>
+                                <option value="foundation">Foundation Courses</option>
+                                <option value="tuition">School Tuition</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+                    </form>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15222.155799980696!2d78.39120615!3d17.481755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb911a37c0fae3%3A0xc3cf3337e750ac13!2sKukatpally%20Housing%20Board%20Colony%2C%20Kukatpally%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1683015432!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section fade-in">
+        <div class="container">
+            <h2 style="font-size: 3rem; margin-bottom: 20px;">Admissions Open 2026</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px; opacity: 0.9;">Take the first step towards a brilliant engineering or medical career today.</p>
+            <a href="contact.html" class="btn btn-accent" style="font-size: 1.2rem; padding: 15px 40px;">Enroll Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Medha IIT Academy</h3>
+                    <p>Colony, Number 1 B St, Kukatpally Housing Board Colony, Bhagya Nagar Colony, Kukatpally, Hyderabad, Telangana 500072</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <p>Phone: +91 90102 46824</p>
+                    <p>Email: info@medhaiitacademy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Medha IIT Academy. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919010246824" class="whatsapp-float" target="_blank">
+        <svg fill="#fff" viewBox="0 0 24 24" style="width:35px;height:35px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
